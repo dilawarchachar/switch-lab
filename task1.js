@@ -1,4 +1,5 @@
 let days = prompt("Enter any charater from 1 to 7")
+days=Number(days)
 switch (days) {
     case 1:
         console.log("monday")
@@ -29,6 +30,6 @@ switch (days) {
         break
 
     default:
-        console.log("invaild ")
+        console.log("invaild input ")
 
 }
